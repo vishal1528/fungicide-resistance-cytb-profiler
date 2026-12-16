@@ -44,6 +44,26 @@ Point mutations in mitochondrial cytochrome b (especially at canonical positions
 - **Phylogeny (`results/cytb_phylogeny.nwk`)**: Each of the four fungal species forms a monophyletic clade with 100% bootstrap support when rooted on *Puccinia triticina*.
 - **ProtParam PCA (`results/protparam_pca_scores.csv`)**: PC1 (50.6% variance) and PC2 (26.1% variance) capture 76.7% of total variance across the four intrinsic physicochemical descriptors and separate all four species cleanly without partial-length bias.
 
+### Target-Site Screening
+
+![Target-site screening at CYTB positions 129, 137, and 143](results/target_site_screening.png)
+*Figure 1: Target-site residue screening across 22 fungal CYTB proteins, highlighting the G143A variant in Magnaporthe oryzae isolate T22.2 (`YDX54177.1`).*
+
+### Sequence Conservation (Shannon Entropy)
+
+![Per-column Shannon entropy conservation profile of CYTB](results/shannon_entropy_profile.png)
+*Figure 2: Per-column Shannon entropy across the 394-column CYTB alignment and zoomed Qo pocket motif (`GYVLPYGQMSLW` and `G143A`).*
+
+### Phylogenetic Reconstruction
+
+![Rooted BLOSUM62 Neighbor-Joining phylogeny of fungal CYTB](results/cytb_phylogeny.png)
+*Figure 3: Rooted BLOSUM62 Neighbor-Joining tree (500 bootstrap replicates) using Puccinia triticina as the Basidiomycete outgroup.*
+
+### ProtParam Physicochemical PCA
+
+![PCA biplot and variance explained for ProtParam descriptors](results/protparam_pca.png)
+*Figure 4: Principal component biplot and scree plot of standardized ProtParam descriptors (`pI`, `GRAVY`, `aromaticity`, `instability_index`) across all 22 sequences.*
+
 ## Project Structure
 
 ```text
