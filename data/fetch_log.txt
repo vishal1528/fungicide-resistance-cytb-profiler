@@ -1,0 +1,63 @@
+CYTB Fetch Log - 2026-12-16T17:00:57.040802+00:00
+Biopython version: 1.88
+Entrez email: vp6345980@gmail.com
+Preferred length: 350-420 aa; fallback minimum: 200 aa
+
+=== Magnaporthe oryzae (Ascomycete (rice/wheat blast)) ===
+Query: ("Magnaporthe oryzae"[Organism] OR "Pyricularia oryzae"[Organism]) AND ("cytochrome b"[Title] OR "apocytochrome b"[Title] OR "Complex III subunit 3"[Title] OR "ubiquinol cytochrome c oxidoreductase apocytochrome b"[Title] OR cob[Gene Name] OR cytb[Gene Name] OR CYTB[Gene Name])
+NCBI total hits: 122 (fetched IDs: 122)
+Passed pre-filter for GenPept fetch: 4
+Validated >= 200 aa CYTB covering Qo + PEWY: 4 (full-length non-partial 350-420 aa: 0)
+Resistance-associated variants found (>= 200 aa pool): 1; included in selection: 1
+Selected for final dataset: 4 (partial/truncated: 4)
+Dropped counts by filter:
+  - length_below_200: 34
+  - title_activator: 58
+  - title_cytochrome b5: 2
+  - title_succinate dehydrogenase: 24
+Selected accessions: YDX54177.1, UWI54374.1, YDX54162.1, YP_010486830.1
+
+=== Zymoseptoria tritici (Ascomycete (Septoria tritici blotch)) ===
+Query: ("Zymoseptoria tritici"[Organism] OR "Mycosphaerella graminicola"[Organism]) AND ("cytochrome b"[Title] OR "apocytochrome b"[Title] OR "Complex III subunit 3"[Title] OR "ubiquinol cytochrome c oxidoreductase apocytochrome b"[Title] OR cob[Gene Name] OR cytb[Gene Name] OR CYTB[Gene Name])
+NCBI total hits: 98 (fetched IDs: 98)
+Passed pre-filter for GenPept fetch: 78
+Validated >= 200 aa CYTB covering Qo + PEWY: 78 (full-length non-partial 350-420 aa: 4)
+Resistance-associated variants found (>= 200 aa pool): 0; included in selection: 0
+Selected for final dataset: 7 (partial/truncated: 5)
+Dropped counts by filter:
+  - length_below_200: 6
+  - title_reductase: 1
+  - title_succinate dehydrogenase: 13
+Selected accessions: AYO45620.1, AAP81933.1, AZP56771.1, AZP56772.1, AZP56774.1, AZP56788.1, AZP56844.1
+
+=== Fusarium graminearum (Ascomycete (Fusarium head blight)) ===
+Query: ("Fusarium graminearum"[Organism] OR "Gibberella zeae"[Organism]) AND ("cytochrome b"[Title] OR "apocytochrome b"[Title] OR "Complex III subunit 3"[Title] OR "ubiquinol cytochrome c oxidoreductase apocytochrome b"[Title] OR cob[Gene Name] OR cytb[Gene Name] OR CYTB[Gene Name])
+NCBI total hits: 131 (fetched IDs: 131)
+Passed pre-filter for GenPept fetch: 106
+Validated >= 200 aa CYTB covering Qo + PEWY: 106 (full-length non-partial 350-420 aa: 106)
+Resistance-associated variants found (>= 200 aa pool): 0; included in selection: 0
+Selected for final dataset: 7 (partial/truncated: 0)
+Dropped counts by filter:
+  - title_activator: 8
+  - title_endonuclease: 14
+  - title_hypothetical: 1
+  - title_reductase: 1
+  - title_unknown: 1
+Selected accessions: ABC86606.1, AKB93388.1, DAC73475.1, QID44209.1, UPX01982.1, QID44262.1, QID44469.1
+
+=== Puccinia triticina (Basidiomycete outgroup (wheat leaf rust)) ===
+Query: ("Puccinia triticina"[Organism]) AND ("cytochrome b"[Title] OR "apocytochrome b"[Title] OR "Complex III subunit 3"[Title] OR "ubiquinol cytochrome c oxidoreductase apocytochrome b"[Title] OR cob[Gene Name] OR cytb[Gene Name] OR CYTB[Gene Name])
+NCBI total hits: 6 (fetched IDs: 6)
+Passed pre-filter for GenPept fetch: 4
+Validated >= 200 aa CYTB covering Qo + PEWY: 4 (full-length non-partial 350-420 aa: 2)
+Resistance-associated variants found (>= 200 aa pool): 0; included in selection: 0
+Selected for final dataset: 4 (partial/truncated: 2)
+Dropped counts by filter:
+  - title_succinate dehydrogenase: 2
+Selected accessions: QDG01346.1, YP_009680272.1, AAY67655.1, ABB54705.1
+
+=== SUMMARY ===
+Total sequences written: 22
+Per-species counts: Magnaporthe oryzae=4, Zymoseptoria tritici=7, Fusarium graminearum=7, Puccinia triticina=4
+Output FASTA: data\raw_cytb_proteins.fasta
+Output metadata CSV: data\protein_metadata.csv

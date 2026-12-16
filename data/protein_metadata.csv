@@ -1,0 +1,23 @@
+accession,version,species,isolate_or_strain,host,country,length_aa,mol_weight,pI,GRAVY,aromaticity,instability_index,is_partial,retrieved_on
+YDX54177.1,1,Magnaporthe oryzae,T22.2,Oryza sativa,Portugal: Coruche,342,38524.0,7.1,0.7412,0.1579,38.57,True,2026-12-16
+UWI54374.1,1,Magnaporthe oryzae,Guy11,NA,NA,342,38509.98,7.1,0.7348,0.1579,38.46,True,2026-12-16
+YDX54162.1,1,Magnaporthe oryzae,M22.7,Oryza sativa,Portugal: Montemor-o-Velho,342,38509.98,7.1,0.7348,0.1579,38.46,True,2026-12-16
+YP_010486830.1,1,Magnaporthe oryzae,Guy11,NA,NA,342,38509.98,7.1,0.7348,0.1579,38.46,True,2026-12-16
+AYO45620.1,1,Zymoseptoria tritici,IPO323,NA,Netherlands,390,43929.41,7.88,0.7041,0.1462,36.25,False,2026-12-16
+AAP81933.1,1,Zymoseptoria tritici,ST1/MBC,NA,NA,388,43688.12,6.83,0.7366,0.1469,36.84,False,2026-12-16
+AZP56771.1,1,Zymoseptoria tritici,WAI55,NA,NA,353,39572.3,7.52,0.7482,0.153,37.83,True,2026-12-16
+AZP56772.1,1,Zymoseptoria tritici,WAI326,NA,NA,384,43258.69,7.19,0.7435,0.1484,37.34,True,2026-12-16
+AZP56774.1,1,Zymoseptoria tritici,WAI56,NA,NA,373,41978.24,8.55,0.7646,0.1528,36.07,True,2026-12-16
+AZP56788.1,1,Zymoseptoria tritici,WAI322,NA,NA,383,42990.27,6.92,0.735,0.1462,37.0,True,2026-12-16
+AZP56844.1,1,Zymoseptoria tritici,WAI332,NA,NA,373,41823.96,6.55,0.7866,0.1501,36.89,True,2026-12-16
+ABC86606.1,1,Fusarium graminearum,PH-1,NA,NA,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+AKB93388.1,1,Fusarium graminearum,CBS 185.32,NA,NA,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+DAC73475.1,1,Fusarium graminearum,CS3005,NA,NA,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+QID44209.1,1,Fusarium graminearum,NA,NA,Netherlands,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+UPX01982.1,1,Fusarium graminearum,NA,NA,NA,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+QID44262.1,1,Fusarium graminearum,NA,NA,Germany,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+QID44469.1,1,Fusarium graminearum,NA,NA,Russia,390,43831.67,7.85,0.7944,0.1385,40.13,False,2026-12-16
+QDG01346.1,1,Puccinia triticina,HnZU18-3,wheat,NA,380,42780.33,7.18,0.8366,0.1395,35.17,False,2026-12-16
+YP_009680272.1,1,Puccinia triticina,HnZU18-3,wheat,NA,380,42780.33,7.18,0.8366,0.1395,35.17,False,2026-12-16
+AAY67655.1,1,Puccinia triticina,Prec376,NA,NA,332,37252.8,9.23,0.7919,0.1386,35.49,True,2026-12-16
+ABB54705.1,1,Puccinia triticina,376,NA,NA,332,37252.8,9.23,0.7919,0.1386,35.49,True,2026-12-16

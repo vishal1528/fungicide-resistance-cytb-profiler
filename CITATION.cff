@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fungicide-resistance-cytb-profiler: QoI Resistance Screening, Conservation, and Phylogeny of Fungal Cytochrome b"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: "MIT"
+repository-code: "https://github.com/vishal1528/fungicide-resistance-cytb-profiler"
+authors:
+  - family-names: "Prasad"
+    given-names: "Vishal"
+    affiliation: "B.Sc. Life Sciences, Dyal Singh College, University of Delhi"
+    email: "vp6345980@gmail.com"
+keywords:
+  - cytochrome b
+  - QoI fungicides
+  - strobilurin resistance
+  - G143A
+  - F129L
+  - G137R
+  - bioinformatics
+  - plant pathology

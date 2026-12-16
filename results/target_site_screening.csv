@@ -1,0 +1,23 @@
+accession,species,isolate,res_129,res_137,res_143,context_129,context_137,context_143,site_129_status,site_137_status,site_143_status,classification,coverage_flag
+YDX54177.1,Magnaporthe oryzae,T22.2,F,G,A,AIGFLGY,LPYGQMS,SLWAATV,Wild-type,Wild-type,Resistance-associated variant (G143A),Resistance-associated variant (G143A),Full Qo site coverage (partial protein)
+UWI54374.1,Magnaporthe oryzae,Guy11,F,G,G,AIGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+YDX54162.1,Magnaporthe oryzae,M22.7,F,G,G,AIGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+YP_010486830.1,Magnaporthe oryzae,Guy11,F,G,G,AIGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+AYO45620.1,Zymoseptoria tritici,IPO323,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+AAP81933.1,Zymoseptoria tritici,ST1/MBC,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+AZP56771.1,Zymoseptoria tritici,WAI55,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+AZP56772.1,Zymoseptoria tritici,WAI326,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+AZP56774.1,Zymoseptoria tritici,WAI56,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+AZP56788.1,Zymoseptoria tritici,WAI322,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+AZP56844.1,Zymoseptoria tritici,WAI332,F,G,G,ATAFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+ABC86606.1,Fusarium graminearum,PH-1,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+AKB93388.1,Fusarium graminearum,CBS 185.32,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+DAC73475.1,Fusarium graminearum,CS3005,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+QID44209.1,Fusarium graminearum,NA,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+UPX01982.1,Fusarium graminearum,NA,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+QID44262.1,Fusarium graminearum,NA,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+QID44469.1,Fusarium graminearum,NA,F,G,G,VTGFLGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+QDG01346.1,Puccinia triticina,HnZU18-3,F,G,G,ATAFMGY,LPYGQMS,SLWG--I,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+YP_009680272.1,Puccinia triticina,HnZU18-3,F,G,G,ATAFMGY,LPYGQMS,SLWG--I,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage
+AAY67655.1,Puccinia triticina,Prec376,F,G,G,ATAFMGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)
+ABB54705.1,Puccinia triticina,376,F,G,G,ATAFMGY,LPYGQMS,SLWGATV,Wild-type,Wild-type,Wild-type,Wild-type,Full Qo site coverage (partial protein)

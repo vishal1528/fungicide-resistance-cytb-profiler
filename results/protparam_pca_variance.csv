@@ -1,0 +1,5 @@
+component,explained_variance_ratio,cumulative_variance_ratio,singular_value
+PC1,0.506407,0.506407,6.675614
+PC2,0.260782,0.767189,4.790493
+PC3,0.179955,0.947144,3.979447
+PC4,0.052856,1.0,2.156701

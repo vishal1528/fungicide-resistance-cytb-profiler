@@ -1,0 +1,12 @@
+Aligner: MAFFT v7.526 (2024/Apr/26) (mafft.bat)
+Sequences aligned: 22
+Alignment length (columns): 394
+Total gap characters: 502 / 8668
+Overall gap fraction: 0.057914
+Canonical reference accession: AAP81933.1
+Site 129 alignment column: 129
+Site 137 alignment column: 137
+Site 143 alignment column: 143
+PEWY motif alignment columns: 272-275
+Entropy valid columns (gap <= 30%): 376 / 394
+Tree method: BLOSUM62 Neighbor-Joining, 500 bootstrap replicates, rooted on Puccinia triticina

@@ -1,0 +1,28 @@
+# Virtual environments and local portable bioinformatics tools
+.venv/
+venv/
+env/
+tools/
+.venv/tools/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary intermediate outputs
+*.tmp
+*.bak
